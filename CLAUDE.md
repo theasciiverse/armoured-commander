@@ -37,10 +37,7 @@ tombstone. Bigger encounter hexes on big screens, and sound
 - Sounds: the original's `sounds/*.wav` (GPL with the rest), unchanged
   in `data/sounds/`, built into the binary.
 - Steamworks is dropped.
-- The name stays "Armoured Commander" (David, 2026-10-18), with Gregory
-  Adam Scott's blessing to be asked for (sudasana@gmail.com, in the
-  original's copyright lines); to be asked after the Asciiverse launch,
-  so there is something to show him (David, 2026-10-18).
+- The name stays "Armoured Commander".
 - The sequel, Armoured Commander II, is cloned at
   `../../references/Armoured Commander II` (GPL 3.0.2, 2020). It is a
   separate title for later; its newer Steam versions are not GPL data.
